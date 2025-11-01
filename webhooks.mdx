@@ -1,0 +1,52 @@
+---
+title: "Webhooks"
+---
+
+## Webhooks
+
+Webhooks allow you to receive real-time notifications about events in the Роман Романов platform.
+
+<Callout kind="info">
+  Webhooks are a powerful way to integrate external systems with our platform.
+</Callout>
+
+### Setting Up Webhooks
+
+1. **Create a Webhook Endpoint**: Set up a server to receive POST requests.
+2. **Register the Webhook**: Use our API to register your endpoint.
+
+```javascript
+// Register a webhook
+fetch('https://api.example.com/webhooks', {
+  method: 'POST',
+  headers: {
+    'Content-Type': 'application/json',
+    'Authorization': 'Bearer YOUR_API_KEY'
+  },
+  body: JSON.stringify({ "url": "https://yourdomain.com/webhook" })
+});
+```
+
+### Event Types
+
+- **User Signup**: Triggered when a new user signs up.
+- **Purchase Completed**: Triggered when a purchase is completed.
+
+## Handling Failures
+
+Ensure your endpoint correctly handles retries and failures:
+
+- Respond with a 200 status code for successful processing.
+- Implement a retry mechanism for failed deliveries.
+
+<Expandable title="Security Considerations">
+  - Verify payloads using signatures.
+  - IP whitelisting can prevent unauthorized requests.
+</Expandable>
+
+## Example Use Cases
+
+- **CRM Integration**: Sync new users with your CRM.
+- **Analytics**: Track purchases for business insights.
+
+<Image src="https://example.com/webhooks.png" alt="Webhooks Integration" width="800" height="400" />

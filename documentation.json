@@ -1,0 +1,58 @@
+{
+  "name": "Роман Романов Documentation",
+  "initialRoute": "introduction",
+  "colors": {
+    "light": { "brand": "#3B82F6" },
+    "dark": { "brand": "#85a1ff" }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "icon": "rocket",
+            "pages": [
+              { "title": "Introduction", "path": "introduction", "icon": "star" },
+              { "title": "Getting Started", "path": "getting-started", "icon": "home" }
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "icon": "lightbulb",
+            "pages": [
+              { "title": "Authentication", "path": "authentication", "icon": "key" }
+            ]
+          },
+          {
+            "group": "Advanced",
+            "icon": "zap",
+            "pages": [
+              { "title": "Webhooks", "path": "webhooks", "icon": "webhook" }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "openapi": "openapi.yaml",
+            "icon": "terminal"
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "icon": "clock",
+        "pages": [
+          { "title": "Release History", "path": "changelog", "icon": "history" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+---
+title: "Authentication"
+---
+
+## Authentication
+
+Learn how to authenticate users securely on the Роман Романов platform.
+
+<Callout kind="alert">
+  Always keep your authentication credentials secure and private.
+</Callout>
+
+### Methods
+
+We offer multiple authentication methods to suit your needs:
+
+- **OAuth2**: Standard protocol for secure authorization.
+- **API Keys**: Simple and effective for server-to-server communication.
+
+<Tabs>
+  <Tab title="OAuth2" icon="lock">
+    ```bash
+    curl -X POST https://example.com/oauth/token -d 'grant_type=client_credentials&client_id=YOUR_CLIENT_ID&client_secret=YOUR_CLIENT_SECRET'
+    ```
+  </Tab>
+  <Tab title="API Key" icon="key">
+    ```javascript
+    const apiKey = 'YOUR_API_KEY';
+    fetch('https://api.example.com/data', {
+      headers: {
+        'Authorization': `Bearer ${apiKey}`
+      }
+    });
+    ```
+  </Tab>
+</Tabs>
+
+## Best Practices
+
+- Rotate keys regularly to minimize risk.
+- Use scopes to limit access to your API.
+
+<Expandable title="Advanced Tips" default-open="false">
+  - Implement two-factor authentication for additional security.
+  - Monitor and log all access attempts for auditing purposes.
+</Expandable>
